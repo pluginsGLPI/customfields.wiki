@@ -2,6 +2,7 @@
 
 ## Version 1.6
 Support for new item : Budget
+Support for Datainjection plugin
 
 ## Version 1.5
 
