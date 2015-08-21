@@ -3,8 +3,9 @@
 This can be done by downloading the latest archive file for your version of GLPI from :
 https://github.com/dethegeek/customfields/releases
 
-To extract a tar archive: tar zxvf <filename>
-To extract a zip archive: unzip <filename>
+To extract a tar archive: `tar zxvf <filename>`
+
+To extract a zip archive: `unzip <filename>`
 
 The archive contains a folder named customfields-<branch>. Rename it to customfields (lowercase) and move it to glpi/plugins/
 
